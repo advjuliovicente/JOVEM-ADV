@@ -1,4 +1,4 @@
-# Advocacia Smart · Netflix Jurídica
+# Advocacia Smart · O streaming da prática jurídica
 
 Plataforma de temporadas e episódios de prática jurídica para o jovem advogado, criada por Julio Vicente (@advocaciasmart_). O acesso é exclusivo para quem assina pela Hotmart.
 
