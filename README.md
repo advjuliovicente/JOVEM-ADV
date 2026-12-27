@@ -1,6 +1,6 @@
-# Advocacia Smart · O streaming da prática jurídica
+# Jovem Advogado · O streaming da prática jurídica
 
-Plataforma de temporadas e episódios de prática jurídica para o jovem advogado, criada por Julio Vicente (@advocaciasmart_). O acesso é exclusivo para quem assina pela Hotmart.
+Plataforma de temporadas e episódios de prática jurídica para o jovem advogado, criada por Julio Vicente (@jovemadvogado.br). O acesso é exclusivo para quem assina pela Hotmart.
 
 ## Endereços
 
@@ -65,7 +65,7 @@ const VSL_URL = "https://player.vimeo.com/video/123456";
 
 ## Modelos de e-mail sugeridos
 
-**Invite user** · Assunto: `Seu acesso à Advocacia Smart chegou`
+**Invite user** · Assunto: `Seu acesso ao Jovem Advogado chegou`
 
 ```html
 <h2>Compra confirmada!</h2>
@@ -74,7 +74,7 @@ const VSL_URL = "https://player.vimeo.com/video/123456";
 <p>Depois, entre sempre com este e-mail ({{ .Email }}) e a senha que você criou.</p>
 ```
 
-**Reset password** · Assunto: `Seu link de acesso à Advocacia Smart`
+**Reset password** · Assunto: `Seu link de acesso ao Jovem Advogado`
 
 ```html
 <h2>Criar ou trocar sua senha</h2>
@@ -106,7 +106,7 @@ O texto das temporadas não fica legível no repositório. Para alterar episódi
 
 ## Domínio próprio depois
 
-1. Compre o domínio (ex.: `advocaciasmart.com.br` no Registro.br).
+1. Compre o domínio (ex.: `jovemadvogado.com.br` no Registro.br).
 2. No DNS, crie um `CNAME` de `www` apontando para `advjuliovicente.github.io`.
 3. GitHub: **Settings → Pages → Custom domain** e marque **Enforce HTTPS**.
 4. Atualize no Supabase a Site URL, as Redirect URLs e o segredo `SITE_URL`.
