@@ -63,6 +63,8 @@ const CHECKOUT_URL = "https://pay.hotmart.com/SEU-CODIGO";
 const VSL_URL = "https://player.vimeo.com/video/123456";
 ```
 
+Enquanto `CHECKOUT_URL` estiver vazio, os botões de assinar não levam ao pagamento. Enquanto `VSL_URL` estiver vazio, a capa do vídeo aparece com o aviso "Em breve" e o play não funciona.
+
 ## Modelos de e-mail sugeridos
 
 **Invite user** · Assunto: `Seu acesso ao Jovem Advogado chegou`
@@ -88,6 +90,7 @@ const VSL_URL = "https://player.vimeo.com/video/123456";
 index.html                      Plataforma: login, área do aluno e player
 conteudo.enc                    Temporadas criptografadas (AES-GCM)
 assinar/index.html              Página de vendas de R$ 24,90/mês
+assinar/js/                     GSAP e ScrollTrigger (licença gratuita da GSAP)
 404.html                        Página de erro no visual da marca
 supabase/functions/hotmart-webhook/   Função que recebe a Hotmart
 supabase/migrations/            Tabelas e regras de acesso do banco
