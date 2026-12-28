@@ -324,11 +324,7 @@ figcaption{margin-top:12px;font-weight:600;font-size:16px;line-height:1.3}
 .guar h3{font-size:clamp(28px,2.8vw,40px);line-height:1.05}
 .guar p{margin-top:12px;color:#d0ddd5}
 
-/* professor e perguntas */
-.prof{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.prof>svg{width:100%;height:auto}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px}
-.facts dt{font:700 22px/1.2 var(--title)}.facts dd{margin-top:5px;font-size:16px;color:var(--quiet)}
+/* perguntas */
 .faq{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,6vw,96px);align-items:start}
 .faq details{border-top:1px solid #c5d1c9}.faq details:last-child{border-bottom:1px solid #c5d1c9}
 .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;font:700 20px/1.3 var(--title)}
@@ -401,7 +397,6 @@ html:not(.mv) .huge i:not(:last-child){display:none}html:not(.mv) .cal i:nth-chi
   .cells{grid-template-columns:minmax(0,1fr)}
   .cells li:nth-child(even){border-left:0}.cells li+li{border-top-width:1px}
   .cells a{min-height:0}
-  .prof{grid-template-columns:minmax(0,1fr)}.prof>svg{width:150px}
   .nav>div{width:100%;justify-content:space-between}.nav .btn{display:none}
   footer{padding-bottom:124px}
   .buybar{display:flex;position:fixed;inset:auto 0 0;z-index:35;align-items:center;justify-content:space-between;gap:14px;background:var(--ink);color:var(--paper);padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);visibility:hidden;transition:transform .35s var(--ease),visibility .35s}
@@ -413,7 +408,6 @@ html:not(.mv) .huge i:not(:last-child){display:none}html:not(.mv) .cal i:nth-chi
   .bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:12px}
   .bx{grid-column:auto!important;min-height:230px;padding:24px}
   .bx .huge{margin-bottom:26px}
-  .facts{grid-template-columns:minmax(0,1fr);gap:18px}
   .leaf.y{transform:rotate(-2.5deg)}.leaf.g{transform:rotate(2.5deg)}
   .pocket .phone{--pw:min(336px,88vw);height:auto;min-height:650px}
   .last .card{--cw:min(330px,82vw)}.last{min-height:290px}
@@ -587,22 +581,6 @@ html:not(.mv) .huge i:not(:last-child){display:none}html:not(.mv) .cal i:nth-chi
 </div></section>
 
 <!-- PROVA SOCIAL: quando tiver depoimentos reais (nome, cidade, ano de OAB e frase), a seção entra aqui. -->
-
-<section class="band white" id="professor">
-    <div class="in prof">
-      <!-- FOTO: troque este <svg> por <img src="julio.webp" alt="Julio Vicente"> quando tiver um retrato em boa resolução. -->
-      <svg viewBox="0 0 256 256" aria-hidden="true"><use href="#logo"/></svg>
-      <div>
-        <h2>Quem ensina é Julio Vicente</h2>
-        <p class="lede">Advogado e empresário, criador do Jovem Advogado. Ensina estudantes e advogados iniciantes a começarem na advocacia com segurança e organização.</p>
-        <dl class="facts">
-          <div><dt>Mais de 400</dt><dd>alunos e advogados iniciantes auxiliados</dd></div>
-          <div><dt>PUC-SP</dt><dd>especialização em Direito Digital</dd></div>
-          <div><dt>Santos e São Paulo</dt><dd>mora em Santos e atua na Berrini</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
 
 <section class="band paper" id="perguntas">
     <div class="in faq">
@@ -908,12 +886,11 @@ if(!calm&&window.gsap&&window.ScrollTrigger){
   rise('.now figure',i=>({y:110,rotation:i?8:-8}));
   gsap.from('.row figure',{x:240,ease:'power1.out',scrollTrigger:{trigger:'.row',start:'top bottom',end:'top 45%',scrub:.5}});
 
-  /* 9. oferta, professor e perguntas */
+  /* 9. oferta e perguntas */
   rise('.price',{scale:.5,transformOrigin:'0 100%'},{end:'top 45%'});
   rise('.guar',{y:130,rotationY:-26,transformPerspective:1200});
   gsap.to('#seal',{rotation:220,svgOrigin:'100 100',ease:'none',scrollTrigger:{trigger:'.guar',start:'top bottom',end:'bottom top',scrub:.6}});
-  gsap.from('.prof>svg',{x:()=>-innerWidth*.4,rotation:-360,ease:'power1.out',scrollTrigger:{trigger:'.prof',start:'top bottom',end:'top 35%',scrub:.6}});
-  rise('.facts>div',i=>({y:50+i*30}));rise('.faq details',{y:46,opacity:0},{end:'top 84%'});
+  rise('.faq details',{y:46,opacity:0},{end:'top 84%'});
 
   /* 10. fecho: a carteirinha de Sócio gira */
   gsap.fromTo('#spin',{rotationY:-200,rotationX:10,rotationZ:-6},{rotationY:372,rotationX:4,rotationZ:4,ease:'none',scrollTrigger:{trigger:'#fecho',start:'top bottom',end:'max',scrub:.7}});
